@@ -1,0 +1,7 @@
+{
+  "name": "Vạn Kính Văn Học",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "description": ""
+}
